@@ -47,8 +47,6 @@ def top_fast(players, k):
     lst = sorted(players,key=lambda x:(-x[1],x[0]))
     return lst[:k]
 
-print(top_fast(make_players(),6))
-
 def rank_fast(players, name):
     """Cùng kết quả với rank_slow; không gọi bản cũ, không sắp xếp; một lượt duyệt sau khi biết điểm của người cần tìm."""
     found = False

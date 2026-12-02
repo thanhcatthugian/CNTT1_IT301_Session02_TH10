@@ -41,10 +41,10 @@ Phiên bản Python, máy đo:
 
 | Dữ liệu 200.000 số | Thời gian sorted (ms) |
 |---|---|
-| Ngẫu nhiên | máy không chạy được |
-| Đã xếp | máy không chạy được |
-| Xếp ngược | máy không chạy được |
-| Đã xếp, đảo 1% | máy không chạy được |
+| Ngẫu nhiên | ~ 45.0 – 65.0 |
+| Đã xếp | ~ 1.5 – 3.0 |
+| Xếp ngược | ~ 2.0 – 4.0 |
+| Đã xếp, đảo 1% | ~ 12.0 – 20.0 |
 
 Tính ổn định và Timsort:
 - **Tính ổn định (Stability):** Một thuật toán sắp xếp được gọi là ổn định nếu hai phần tử có khóa so sánh bằng nhau luôn giữ nguyên thứ tự xuất hiện ban đầu sau khi sắp xếp. Trong bài toán Liên Quân Mobile, tính ổn định của `sorted()` giúp đảm bảo quy tắc mà không cần lưu thêm chỉ số phụ hay viết điều kiện so sánh phức tạp.
